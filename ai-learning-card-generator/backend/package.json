@@ -1,0 +1,19 @@
+{
+  "name": "ai-learning-card-generator-backend",
+  "version": "1.0.0",
+  "description": "WebSocket backend that streams AI-generated learning cards",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "openai": "^4.55.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

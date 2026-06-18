@@ -1,0 +1,67 @@
+:root {
+  
+  --color-bg: #1f3b2c;
+  --color-bg-soft: #28493a;
+  --color-card: #fbf7ee;
+  --color-ink: #20241f;
+  --color-ink-soft: #4a5246;
+  --color-accent: #e8a33d;
+  --color-accent-dark: #c97f1f;
+  --color-danger: #c76b5d;
+  --color-success: #7fae8d;
+  --color-muted: #9cb8a6;
+  --color-border: rgba(255, 255, 255, 0.12);
+
+  
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-bg);
+  background-image: radial-gradient(circle at 15% 0%, var(--color-bg-soft) 0%, transparent 55%);
+  color: var(--color-card);
+  font-family: var(--font-body);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+input {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
